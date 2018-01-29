@@ -8,28 +8,27 @@
     + `Main`
     + `Footer`
 
-## NavBar
-+ `NavBar`
+## Aside
++ `Aside`
   + Components:
-    + `SessionButtonsContainer` + `SessionButtons`
-      + State: `session`
+    + `Search Input`
+      + State: `local`
+    + `AsideButtons`
+    + `FriendsList`
+      + `FriendsListItem`
 
-**Note:** All other components are rendered inside of `MainPage`
-
-## Chirps
-+ `ChirpIndexContainer` + `ChirpIndex`
-  + Route: `/#/dashboard`
-  + State: `chirps`, `users`
+## Header
++ `Header`
   + Components:
-      + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`, `ui`
+      + `HeaderButtons` 
+      + `Receiver`
+        + props: `users[:username]`, `users[:status]`
 
-+ `ProfileIndexContainer` + `ChirpIndex`
-  + Route: `/#/users/:userId`
-  + State: `chirps`, `users`
++ `MessagesIndexContainer` + `MessagesIndex`
+  + State: `messages`, `users`
   + Components:
-    + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`, `ui`
+    + `MessageIndexItem`
+      + State: `messages[:id]`, `ui`
 
 + `ChirpShowContainer` + `ChirpShow`
   + Route: `/#/chirps/:chirpId`
