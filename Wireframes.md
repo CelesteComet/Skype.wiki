@@ -1,1 +1,1 @@
-![](./main.png)
+[[images/main.png]]
